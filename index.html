@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skoda Kushaq 2024 — Trải nghiệm chi tiết | AutoDrive</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Source Serif 4', Georgia, serif;
+            background: #faf9f7;
+            color: #1a1a1a;
+            font-size: 18px;
+            line-height: 1.85;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .site-header {
+            border-bottom: 1px solid #1a1a1a;
+            padding: 18px 0 12px;
+        }
+
+        .site-header-inner {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+        }
+
+        .site-name {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .site-date {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            color: #666;
+            letter-spacing: 1px;
+        }
+
+        .category-strip {
+            border-bottom: 3px double #1a1a1a;
+            border-top: 1px solid #1a1a1a;
+            text-align: center;
+            padding: 7px 0;
+            margin-bottom: 48px;
+        }
+
+        .category-strip span {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 10px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        article {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 0 24px 80px;
+        }
+
+        .article-kicker {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 14px;
+        }
+
+        h1.article-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(36px, 6vw, 60px);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -.5px;
+            margin-bottom: 18px;
+        }
+
+        .article-deck {
+            font-size: 19px;
+            font-weight: 300;
+            font-style: italic;
+            color: #444;
+            border-left: 3px solid #1a1a1a;
+            padding-left: 20px;
+            margin-bottom: 28px;
+            line-height: 1.65;
+        }
+
+        .byline {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: #666;
+            border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc;
+            padding: 10px 0;
+            margin-bottom: 36px;
+        }
+
+        .byline strong {
+            color: #1a1a1a;
+            font-weight: 500;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5em;
+            font-weight: 300;
+            color: #222;
+        }
+
+        .article-body p:first-child::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 700;
+            line-height: .82;
+            float: left;
+            margin: 4px 10px 0 0;
+            color: #1a1a1a;
+        }
+
+        .article-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            font-weight: 700;
+            margin: 48px 0 16px;
+            padding-top: 32px;
+            border-top: 1px solid #ddd;
+        }
+
+        .pullquote {
+            margin: 40px 0;
+            padding: 0 0 0 28px;
+            border-left: 4px solid #1a1a1a;
+        }
+
+        .pullquote p {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px !important;
+            font-style: italic;
+            line-height: 1.5;
+            color: #1a1a1a !important;
+            margin-bottom: 8px !important;
+        }
+
+        .pullquote cite {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #888;
+            font-style: normal;
+        }
+
+        figure {
+            margin: 40px -40px;
+        }
+
+        figure img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            max-height: 480px;
+        }
+
+        figcaption {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            color: #666;
+            padding: 10px 40px 0;
+            line-height: 1.5;
+            border-top: 1px solid #ddd;
+            margin-top: 10px;
+        }
+
+        figcaption strong {
+            font-weight: 500;
+            color: #1a1a1a;
+        }
+
+        .spec-box {
+            border: 1px solid #1a1a1a;
+            padding: 28px 32px;
+            margin: 44px 0;
+        }
+
+        .spec-box-title {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 10px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .spec-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            list-style: none;
+        }
+
+        .spec-list li {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            padding: 9px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 16px;
+        }
+
+        .spec-list li:nth-child(odd) {
+            padding-right: 24px;
+        }
+
+        .spec-list li:nth-child(even) {
+            padding-left: 24px;
+            border-left: 1px solid #eee;
+        }
+
+        .spec-list .k {
+            color: #888;
+            font-size: 11px;
+            letter-spacing: .5px;
+        }
+
+        .spec-list .v {
+            font-weight: 500;
+            color: #1a1a1a;
+            text-align: right;
+        }
+
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 40px 0 0;
+            padding-top: 24px;
+            border-top: 1px solid #ddd;
+        }
+
+        .tag {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 11px;
+            letter-spacing: 1px;
+            padding: 5px 12px;
+            border: 1px solid #ccc;
+            color: #666;
+        }
+
+        footer {
+            border-top: 3px double #1a1a1a;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 24px 24px 48px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            color: #999;
+            text-align: center;
+            letter-spacing: .5px;
+        }
+
+        @media (max-width: 600px) {
+            figure {
+                margin: 32px -24px;
+            }
+
+            figcaption {
+                padding: 8px 24px 0;
+            }
+
+            .spec-list {
+                grid-template-columns: 1fr;
+            }
+
+            .spec-list li:nth-child(even) {
+                border-left: none;
+                padding-left: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="site-header-inner">
+            <span class="site-name">AutoDrive Việt Nam</span>
+            <span class="site-date">Tháng 5, 2025 &nbsp;·&nbsp; Trải nghiệm xe</span>
+        </div>
+    </header>
+
+    <div class="category-strip">
+        <span>SUV hạng B &nbsp;·&nbsp; Trải nghiệm thực tế &nbsp;·&nbsp; Skoda Kushaq 2024</span>
+    </div>
+
+    <article>
+
+        <p class="article-kicker">Trải nghiệm &nbsp;/&nbsp; Skoda Kushaq 2024</p>
+        <h1 class="article-title">Khi người châu Âu thầm lặng chinh phục mọi cung đường</h1>
+        <p class="article-deck">130 năm kinh nghiệm chế tác, triết lý "Simply Clever" và nền tảng MQB châu Âu — Skoda
+            Kushaq mang tất cả những điều đó vào tầm tay với mức giá tầm trung.</p>
+        <p class="byline">Bởi <strong>Huy Hoàng Nguyễn</strong> &nbsp;·&nbsp; Biên tập: Nguyễn Huy Hoàng đẹp trai
+            &nbsp;·&nbsp; Ảnh: Skoda Showroom Phú Mỹ Hưng</p>
+
+        <div class="article-body">
+            <p>Có những chiếc xe gây ấn tượng ngay từ cái nhìn đầu tiên. Và có những chiếc xe khiến bạn không muốn ra
+                khỏi xe. Skoda Kushaq thuộc về nhóm thứ hai. Trên đoạn đường từ sân bay về trung tâm thành phố, điều đầu
+                tiên tôi nhận ra không phải là thiết kế hay trang bị — mà là sự yên tĩnh hiếm có. Tiếng ồn gió, tiếng
+                mặt đường, rung động thân xe — tất cả bị hấp thụ đến mức khó tin với một chiếc xe trong phân khúc B-SUV.
+            </p>
+            <p>Đằng sau sự yên tĩnh đó là nền tảng MQB A0 IN — kiến trúc khung gầm mà Volkswagen Group đầu tư phát triển
+                riêng cho thị trường Nam Á và Đông Nam Á. Không phải phiên bản cắt giảm, không phải nền tảng cũ đóng gói
+                lại. Đây là khoản đầu tư thực sự, và người lái cảm nhận được điều đó qua từng cây số.</p>
+        </div>
+
+        <figure>
+            <img src="infrontof.jpg" alt="Skoda Kushaq nhìn từ phía trước" loading="lazy" />
+            <figcaption><strong>Diện mạo phía trước.</strong> Đèn pha LED Matrix với họa tiết tinh thể Crystal — ký hiệu
+                nhận diện đặc trưng của Skoda — kết hợp lưới tản nhiệt hình cánh bướm tạo nên bộ mặt vừa thanh lịch vừa
+                có lực. Khoảng sáng gầm 189mm cao hơn nhiều đối thủ, phù hợp hoàn toàn cho điều kiện đường phố Việt Nam.
+            </figcaption>
+        </figure>
+
+        <div class="article-body">
+            <h2>Biểu tượng Séc — di sản 130 năm trên từng chi tiết</h2>
+            <p>Logo cánh tên Skoda xuất hiện lần đầu vào năm 1926, nhưng ý nghĩa của nó sâu hơn nhiều so với một biểu
+                tượng thương hiệu. Skoda Auto, có trụ sở tại Mladá Boleslav, Cộng hòa Séc, là một trong những nhà sản
+                xuất ô tô lâu đời nhất thế giới — ra đời từ năm 1895, trước cả nhiều thương hiệu lớn mà người Việt Nam
+                quen thuộc ngày nay.</p>
+            <p>Khi gia nhập Volkswagen Group năm 1991, Skoda không đánh mất bản sắc mà còn được tiếp thêm nguồn lực kỹ
+                thuật hàng đầu thế giới. Triết lý "Simply Clever" — thiết kế thông minh phục vụ con người — hiện diện ở
+                những chi tiết bạn chỉ nhận ra sau vài ngày sử dụng: móc treo túi dưới ngăn đựng đồ, đèn tích hợp trên
+                cần gạt nước, hộp đựng vé gửi xe ngay dưới gương chiếu hậu. Nhỏ nhặt, nhưng khiến bạn tự hỏi tại sao xe
+                khác không có.</p>
+        </div>
+
+        <figure>
+            <img src="behind.jpg" alt="Logo và đuôi xe Skoda Kushaq" loading="lazy" />
+            <figcaption><strong>Biểu tượng cánh tên và đuôi xe.</strong> Logo Skoda nổi bật trên khoang hành lý 385 lít
+                — dẫn đầu phân khúc B-SUV. Cụm đèn hậu LED hình chữ C với phản quang kim cương tạo nhận diện mạnh mẽ về
+                đêm, phản ánh ngôn ngữ thiết kế "Modern Solid" mà Skoda theo đuổi từ năm 2011.</figcaption>
+        </figure>
+
+        <div class="article-body">
+            <h2>Vô lăng và buồng lái — nơi người lái là trung tâm</h2>
+            <p>Chạm tay vào vô lăng bọc da thật của Kushaq, cảm giác đầu tiên là sự chắc chắn. Da được xử lý đúng độ,
+                đường khâu tay tỉ mỉ theo từng đường viền, không bị nhão hay bong tróc theo thời gian. Vô lăng ba chấu
+                tích hợp đầy đủ phím điều khiển âm thanh, cruise control và hệ thống thông tin giải trí — bố trí thông
+                minh, không rối mắt.</p>
+            <p>Phía trước người lái là bảng đồng hồ kỹ thuật số Virtual Cockpit 8 inch với giao diện tùy chỉnh được theo
+                nhiều chế độ hiển thị. Trục nhìn từ vô lăng đến màn hình trung tâm 10 inch được thiết kế nghiêng nhẹ về
+                phía lái xe, đúng theo nguyên tắc ergonomics châu Âu: mọi thông tin quan trọng nằm trong tầm nhìn tự
+                nhiên, không cần quay đầu tìm kiếm. Hệ thống Climatronic 2 vùng với nút bấm vật lý — ưu tiên an toàn và
+                trực quan trong mọi điều kiện.</p>
+
+            <div class="pullquote">
+                <p>"Ngồi vào Kushaq, bạn không cần học cách dùng xe. Mọi thứ đã ở đúng chỗ nó phải ở."</p>
+                <cite>— Huy Hoàng Nguyễn, Nhân Viên Skoda Phú Mỹ Hưng</cite>
+            </div>
+        </div>
+
+        <figure>
+            <img src="furniture.jpg" alt="Vô lăng và buồng lái Skoda Kushaq" loading="lazy" />
+            <figcaption><strong>Vô lăng bọc da và buồng lái.</strong> Vô lăng ba chấu điều khiển đa chức năng kết hợp
+                Virtual Cockpit 8 inch và màn hình MIB3 10 inch hỗ trợ Apple CarPlay và Android Auto không dây. Cụm điều
+                hòa Climatronic 2 vùng với nút bấm vật lý — ưu tiên an toàn và trực quan trong mọi điều kiện lái xe.
+            </figcaption>
+        </figure>
+
+        <div class="article-body">
+            <h2>Ghế da và không gian — tiện nghi được đo bằng chất liệu</h2>
+            <p>Ghế bọc da trên bản Style là điểm chạm đầu tiên và ấn tượng nhất khi bước vào xe. Da mềm, có độ đàn hồi
+                tốt, không bị cứng hay bí bách trong điều kiện nắng nóng miền Nam. Ghế lái chỉnh điện 6 hướng kết hợp
+                tựa lưng được định hình chính xác theo cột sống — điều quan trọng với những ai thường xuyên di chuyển
+                đường dài. Mặt ghế và phần ốp cửa được phối chất liệu đồng bộ, mang lại cảm giác cabin liền mạch và chỉn
+                chu.</p>
+            <p>Hàng ghế sau rộng rãi với diện tích đầu gối thoải mái và tựa đầu thiết kế riêng cho cả ba vị trí ngồi.
+                Khoang hành lý 385 lít có miệng khoang vuông vức, ngưỡng cửa thấp — đặt-lấy hành lý không cần khom lưng.
+                Gập hàng ghế sau theo tỉ lệ 60/40, không gian tăng lên đến 1.410 lít, đủ cho một chuyến du lịch gia đình
+                cuối tuần đúng nghĩa.</p>
+        </div>
+
+        <figure>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_interior_8.3.22.jpg/1280px-2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_interior_8.3.22.jpg"
+                alt="Ghế da và không gian nội thất Skoda Kushaq" loading="lazy" />
+            <figcaption><strong>Ghế bọc da và không gian hành khách.</strong> Ghế lái chỉnh điện 6 hướng với da bọc cao
+                cấp, đường khâu tương phản tinh tế. Cửa sổ trời toàn cảnh đổ ánh sáng tự nhiên xuống toàn bộ khoang xe.
+                Vật liệu ốp cửa và taplo được xử lý mềm, khớp ghép chắt lọc không một chi tiết thừa.</figcaption>
+        </figure>
+
+        <div class="article-body">
+            <h2>Động cơ TSI — trái tim châu Âu, sức mạnh vượt con số</h2>
+            <p>Bản 1.5 TSI EVO 150 mã lực ghép hộp số DSG 7 cấp là sự kết hợp mà Volkswagen Group đã mài giũa trong
+                nhiều thập kỷ. Tăng tốc từ 0 lên 100 km/h trong 8.9 giây — nhưng con số đó không nói hết được cảm giác
+                vận hành. Mômen xoắn 250 Nm có mặt liên tục từ 1.500 đến 3.500 vòng/phút, xe phản hồi tức thì ở bất kỳ
+                dải tốc độ nào — không cần chờ hộp số suy nghĩ.</p>
+            <p>Công nghệ Active Cylinder Management tự động tắt 2 trong 4 xi-lanh khi tải nhẹ, giúp tiêu thụ nhiên liệu
+                chỉ khoảng 6–7 lít/100km trong đô thị. Hệ thống treo MacPherson phía trước và thanh xoắn phía sau được
+                tinh chỉnh cân bằng hoàn hảo — vượt ổ gà không lo chói tai, ôm cua không lo nghiêng thân. Đây là chiếc
+                B-SUV hiếm hoi khiến bạn muốn đi đường vòng thay vì đường thẳng.</p>
+        </div>
+
+        <figure>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_engine_8.3.22.jpg/1280px-2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_engine_8.3.22.jpg"
+                alt="Khoang động cơ 1.5 TSI EVO" loading="lazy"
+                onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_front_8.3.22.jpg/640px-2021_Skoda_Kushaq_Style_1.5_TSI_AT_in_Candy_White%2C_front_8.3.22.jpg'" />
+            <figcaption><strong>Động cơ 1.5 TSI EVO — trái tim của Kushaq.</strong> Động cơ tăng áp 4 xi-lanh, dung tích
+                1.498cc, công suất 150 mã lực tại 5.000 vòng/phút, mômen xoắn 250 Nm từ 1.500–3.500 vòng/phút. Công nghệ
+                Active Cylinder Management (ACT) chủ động tắt 2 xi-lanh khi không cần thiết, giảm tiêu hao nhiên liệu mà
+                không ảnh hưởng đến cảm giác lái.</figcaption>
+        </figure>
+
+        <div class="article-body">
+            <h2>An toàn chủ động — trang bị chuẩn châu Âu, không cắt xén</h2>
+            <p>Trong khi một số đối thủ "để dành" tính năng an toàn cho bản cao nhất, Skoda trang bị đầy đủ ngay từ bản
+                tiêu chuẩn. Sáu túi khí, phanh tự động khẩn cấp AEB, cảnh báo lệch làn đường, kiểm soát ổn định thân xe
+                ESC và phân bổ lực phanh điện tử EBD — đây là gói an toàn mà không phải xe nào cùng phân khúc dám làm
+                tiêu chuẩn.</p>
+            <p>Bản Style bổ sung cảnh báo điểm mù, hỗ trợ đỗ xe bằng cảm biến và camera 360 độ — tính năng thường chỉ
+                thấy trên xe hạng C trở lên. Cấu trúc thân xe với tỷ lệ thép cường độ cao trên 70% giúp Kushaq đạt 5 sao
+                trong kiểm định an toàn Latin NCAP — một minh chứng không thể tranh cãi về chất lượng nền tảng MQB châu
+                Âu.</p>
+        </div>
+
+        <div class="spec-box">
+            <p class="spec-box-title">Thông số kỹ thuật — Skoda Kushaq 1.5 TSI Style</p>
+            <ul class="spec-list">
+                <li><span class="k">Động cơ</span><span class="v">1.5 TSI EVO, 4 xi-lanh</span></li>
+                <li><span class="k">Công suất</span><span class="v">150 mã lực / 5.000 rpm</span></li>
+                <li><span class="k">Mô-men xoắn</span><span class="v">250 Nm / 1.500–3.500 rpm</span></li>
+                <li><span class="k">Hộp số</span><span class="v">DSG 7 cấp ly hợp kép</span></li>
+                <li><span class="k">Tăng tốc 0–100 km/h</span><span class="v">8.9 giây</span></li>
+                <li><span class="k">Tiêu hao nhiên liệu</span><span class="v">5.9L / 100km</span></li>
+                <li><span class="k">Kích thước D×R×C</span><span class="v">4.225 × 1.760 × 1.612 mm</span></li>
+                <li><span class="k">Chiều dài cơ sở</span><span class="v">2.651 mm</span></li>
+                <li><span class="k">Khoảng sáng gầm xe</span><span class="v">189 mm</span></li>
+                <li><span class="k">Khoang hành lý</span><span class="v">385 lít (tối đa 1.410 lít)</span></li>
+                <li><span class="k">Số túi khí</span><span class="v">6 túi khí tiêu chuẩn</span></li>
+                <li><span class="k">Giá bán đề xuất</span><span class="v">Từ 799 triệu VNĐ</span></li>
+            </ul>
+        </div>
+
+        <div class="tag-row">
+            <span class="tag">Skoda Kushaq</span>
+            <span class="tag">SUV hạng B</span>
+            <span class="tag">1.5 TSI · DSG 7</span>
+            <span class="tag">Volkswagen Group</span>
+            <span class="tag">MQB A0 IN</span>
+            <span class="tag">Simply Clever</span>
+            <span class="tag">Trải nghiệm 2025</span>
+        </div>
+
+    </article>
+
+    <footer>
+        &copy; 2025 AutoDrive Việt Nam &nbsp;·&nbsp; Mọi quyền được bảo lưu &nbsp;·&nbsp; Giá tham khảo, có thể thay đổi
+        theo thời điểm
+    </footer>
+
+</body>
+
+</html>
